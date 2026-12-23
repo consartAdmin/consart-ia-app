@@ -27,4 +27,4 @@ Cada push na `main` gera o APK em
 iOS envia para o TestFlight quando os segredos da Apple estiverem
 configurados.
 
-Android: `br.com.consart.consart_ia` · iOS: `br.com.consart.ia`
+Android: `br.com.consart.consart_ia` · iOS: `Br.com.consart.ia` (com "B" maiúsculo, igual ao registro na Apple)
